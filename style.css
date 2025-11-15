@@ -1,0 +1,18 @@
+.font-one {
+    font-family: Playfair Display;
+}
+
+.font-two {
+    font-family: Clicker Script;
+}
+
+
+header {
+    min-height: 90px;
+}
+
+.back-image {
+    background-image: url('coffee-image.png');
+    background-size: cover;
+    min-height: 768px;
+}
