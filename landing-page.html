@@ -15,13 +15,13 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css">
 </head>
 
 <body>
-    <header class="flex justify-center align-center bg-zinc-950">
+    <header class="flex justify-center align-center bg-zinc-950 min-h-[90px]">
         <div class="absolute flex justify-around w-full h-20 my-5 mx-25px">
-            <span class="flex w-36 my-[9px]"><img src="bean-scene.png" alt="" class="mx-23 h-8 w-34"></span>
+            <span class="flex w-36 my-[9px]"><img src="/img/bean-scene.png" alt="Logo" class="mx-23 h-8 w-34"></span>
             <nav class="flex mx-21px text-white text-sm gap-16 p-4 font-one">
                 <a href="">Home</a>
                 <a href="">Menu</a>
@@ -36,115 +36,257 @@
         </div>
     </header>
 
-    <div class="back-image">
-        <div class="absolute flex flex-col flex-wrap items-start font-one text-white mt-48 ml-32 w-xl">
-            <!-- square section -->
-            <p class="text-[22px]">We've got your morning covered with</p>
-            <p class="font-two text-[220px]">Coffee</p>
-            <p class="font-one">It is best to start your day with a cup of coffee. Discover the<br>
-                best flavours of coffee you will ever have. We provide the best<br>
-                for our customers.</p>
-            <button
-                class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold">Order
-                Now</button>
-        </div>
-    </div>
-    <div class="flex flex-row gap-22 mx-32 justify-between">
-        <div class="font-one mt-20">
-            <p class="text-[54px] font-bold text-yellow-900 mb-8">Discover the best coffee</p>
-            <p class="text-xl text-neutral-500 mb-8">Bean Scene is a coffee shop that provides you with quality
-                coffee<br>that
-                helps boost your productivity and
-                helps build your mood.<br>Having a cup of coffee is good, but having a cup of real coffee is<br>greater.
-                There is
-                no doubt that you will enjoy this coffee more<br>than others you have ever tasted.</p>
-            <button
-                class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold">Learn
-                More</button>
-        </div>
-        <img src="coffee-beans-cup.png" alt="Coffee beans cup">
-    </div>
-    <img src="coffee-blast.png" alt="Splash of coffee" class="-my-12 -mb-4 w-[30%]">
-    <div class="mx-32 font-one flex flex-col">
-        <p class="text-[54px] font-bold text-yellow-900 mb-8 self-center">Enjoy a new blend of coffee style</p>
-        <div class="self-center">
-            <p class="text-xl text-neutral-500 mb-8">Explore all flavors of coffee with us. There is always a new cup
-                worth experiencing</p>
-        </div>
-        <div class="grid grid-cols-4 gap-[2px] px-4 mb-16">
-            <div class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
-                <img src="cappuccino.png" alt="cappuccino" class="w-full h-[60%] -mt-[10.5%]">
-                <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Cappuccino</p>
-                <p class="self-center">Coffee 50% | Milk 50%</p>
-                <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
+    <section>
+        <div class="bg-[url(/img/coffee-image.png)] h-[768px] bg-cover">
+            <div class="absolute flex flex-col flex-wrap items-start font-one text-white mt-48 ml-32 w-xl">
+                <p class="text-[22px]">We've got your morning covered with</p>
+                <p class="font-two text-[220px]">Coffee</p>
+                <p class="font-one">It is best to start your day with a cup of coffee. Discover the<br>
+                    best flavours of coffee you will ever have. We provide the best<br>
+                    for our customers.</p>
                 <button
-                    class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
-                    Now</button>
-            </div>
-            <div class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
-                <img src="chai-latte.png" alt="chai latte" class="w-full h-[60%] -mt-[10.5%]">
-                <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Chai Latte</p>
-                <p class="self-center">Coffee 50% | Milk 50%</p>
-                <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
-                <button
-                    class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
-                    Now</button>
-            </div>
-            <div class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
-                <img src="macciato.png" alt="macciato" class="w-full -mt-[10.5%]">
-                <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Macciato</p>
-                <p class="self-center">Coffee 50% | Milk 50%</p>
-                <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
-                <button
-                    class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
-                    Now</button>
-            </div>
-            <div class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
-                <img src="espresso.png" alt="espresso" class="w-full -mt-[10.5%]">
-                <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Espresso</p>
-                <p class="self-center">Coffee 50% | Milk 50%</p>
-                <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
-                <button
-                    class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
+                    class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold">Order
                     Now</button>
             </div>
         </div>
-    </div>
-    <img src="coffee-blast.png" alt="Splash of coffee" class="-scale-x-100 w-[27%] absolute right-0 -my-12">
-    <div class="flex flex-col mx-32 font-one gap-4">
-        <p class="text-[54px] font-bold text-yellow-900 self-center">Why are we different?</p>
-        <p class="text-xl text-neutral-500 mb-4 self-center">We don't just make your coffee, we make your day!</p>
-        <div class="grid grid-cols-4 gap-4 px-4 mb-4">
-            <div class="max-h-[364px] w-[280px] bg-orange-100">
-                <img src="coffee-beans-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
-                <p class="text-[28px] text-yellow-900 font-bold text-center">Supreme beans</p>
-                <p class="text-xl text-neutral-500 mb-4 text-center mb-8">Beans that provide<br>great taste</p>
+        <div class="flex flex-row gap-22 mx-32 justify-between">
+            <div class="font-one mt-20">
+                <p class="text-[54px] font-bold text-yellow-900 mb-8">Discover the best coffee</p>
+                <p class="text-xl text-neutral-500 mb-8">Bean Scene is a coffee shop that provides you with quality
+                    coffee<br>that
+                    helps boost your productivity and
+                    helps build your mood.<br>Having a cup of coffee is good, but having a cup of real coffee
+                    is<br>greater.
+                    There is
+                    no doubt that you will enjoy this coffee more<br>than others you have ever tasted.</p>
+                <button
+                    class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold">Learn
+                    More</button>
             </div>
-            <div class="max-h-[364px] w-[280px] bg-orange-50 border border-orange-200">
-                <img src="badge-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
-                <p class="text-[28px] text-yellow-900 font-bold text-center">High quality</p>
-                <p class="text-xl text-neutral-500 mb-4 text-center mb-8">We provide the<br>highest quality</p>
+            <img src="/img/coffee-beans-cup.png" alt="Coffee beans cup">
+        </div>
+        <!-- <img src="/img/coffee-blast.png" alt="Splash of coffee" class="-my-12 -mb-4 w-[30%]"> -->
+        <img src="/img/coffee-blast.png" alt="Splash of coffee" class="-my-32 -mb-4 w-[35%] -scale-x-100 -ml-28">
+        <div class="mx-32 font-one flex flex-col">
+            <p class="text-[54px] font-bold text-yellow-900 mb-8 self-center">Enjoy a new blend of coffee style</p>
+            <div class="self-center">
+                <p class="text-xl text-neutral-500 mb-8">Explore all flavors of coffee with us. There is always a new
+                    cup
+                    worth experiencing</p>
             </div>
-            <div class="max-h-[364px] w-[280px] bg-orange-50 border border-orange-200">
-                <img src="coffee-cup-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
-                <p class="text-[28px] text-yellow-900 font-bold text-center">Extraordinary</p>
-                <p class="text-xl text-neutral-500 mb-4 text-center mb-8">Coffee like you have<br>never tasted</p>
-            </div>
-            <div class="max-h-[364px] w-[280px] bg-orange-50 border border-orange-200">
-                <img src="best-price-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
-                <p class="text-[28px] text-yellow-900 font-bold text-center">Affordable price</p>
-                <p class="text-xl text-neutral-500 mb-4 text-center mb-8">Our coffee prices are<br>easy to afford</p>
+            <div class="grid grid-cols-4 gap-[2px] px-4 mb-16">
+                <div
+                    class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
+                    <img src="/img/cappuccino.png" alt="cappuccino" class="w-full h-[60%] -mt-[10.5%]">
+                    <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Cappuccino</p>
+                    <p class="self-center">Coffee 50% | Milk 50%</p>
+                    <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
+                    <button
+                        class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
+                        Now</button>
+                </div>
+                <div
+                    class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
+                    <img src="/img/chai-latte.png" alt="chai latte" class="w-full h-[60%] -mt-[10.5%]">
+                    <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Chai Latte</p>
+                    <p class="self-center">Coffee 50% | Milk 50%</p>
+                    <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
+                    <button
+                        class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
+                        Now</button>
+                </div>
+                <div
+                    class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
+                    <img src="/img/macciato.png" alt="macciato" class="w-full -mt-[10.5%]">
+                    <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Macciato</p>
+                    <p class="self-center">Coffee 50% | Milk 50%</p>
+                    <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
+                    <button
+                        class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
+                        Now</button>
+                </div>
+                <div
+                    class="h-[364px] w-[280px] bg-orange-50 flex flex-col justify-center gap-6px border border-orange-200">
+                    <img src="/img/espresso.png" alt="espresso" class="w-full -mt-[10.5%]">
+                    <p class="text-[22px] text-yellow-900 font-bold self-center mt-4">Espresso</p>
+                    <p class="self-center">Coffee 50% | Milk 50%</p>
+                    <p class="text-lg text-yellow-900 font-bold self-center">$8.50</p>
+                    <button
+                        class="bg-orange-300 h-12 w-36 mt-4 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center -my-12">Order
+                        Now</button>
+                </div>
             </div>
         </div>
-        <div class="flex flex-col">
-            <p class="text-xl text-neutral-500 text-center">Great ideas start with great coffee, Lets help you achieve
-                that</p>
-            <p class="text-[28px] text-yellow-900 font-bold text-center mb-4">Get started today.</p>
-            <button
-                class="bg-orange-300 h-12 w-36 rounded-3xl shadow-lg shadow-orange-300/30 text-black font-bold self-center mb-8">Join
-                Us</button>
+        <!-- fix -->
+        <img src="/img/coffee-blast.png" alt="Splash of coffee" class=" w-[30%] absolute right-0 -my-24 -mr-20">
+        <!-- fix -->
+        <div class="flex flex-col mx-32 font-one gap-4">
+            <p class="text-[54px] font-bold text-yellow-900 self-center">Why are we different?</p>
+            <p class="text-xl text-neutral-500 mb-4 self-center">We don't just make your coffee, we make your day!</p>
+            <div class="grid grid-cols-4 gap-4 px-4 mb-4">
+                <div class="max-h-[364px] w-[280px] bg-orange-100">
+                    <img src="/img/coffee-beans-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
+                    <p class="text-[28px] text-yellow-900 font-bold text-center">Supreme beans</p>
+                    <p class="text-xl text-neutral-500 mb-4 text-center mb-8">Beans that provide<br>great taste</p>
+                </div>
+                <div class="max-h-[364px] w-[280px] bg-orange-50 border border-orange-200">
+                    <img src="/img/badge-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
+                    <p class="text-[28px] text-yellow-900 font-bold text-center">High quality</p>
+                    <p class="text-xl text-neutral-500 mb-4 text-center mb-8">We provide the<br>highest quality</p>
+                </div>
+                <div class="max-h-[364px] w-[280px] bg-orange-50 border border-orange-200">
+                    <img src="/img/coffee-cup-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
+                    <p class="text-[28px] text-yellow-900 font-bold text-center">Extraordinary</p>
+                    <p class="text-xl text-neutral-500 mb-4 text-center mb-8">Coffee like you have<br>never tasted</p>
+                </div>
+                <div class="max-h-[364px] w-[280px] bg-orange-50 border border-orange-200">
+                    <img src="/img/best-price-icon.png" alt="coffee beans" class="m-auto mt-12 mb-6">
+                    <p class="text-[28px] text-yellow-900 font-bold text-center">Affordable price</p>
+                    <p class="text-xl text-neutral-500 mb-4 text-center mb-8">Our coffee prices are<br>easy to afford
+                    </p>
+                </div>
+            </div>
+            <div class="flex flex-col">
+                <p class="text-xl text-neutral-500 text-center">Great ideas start with great coffee, Lets help you
+                    achieve
+                    that</p>
+                <p class="text-[28px] text-yellow-900 font-bold text-center mb-4">Get started today.</p>
+                <button
+                    class="bg-orange-300 h-12 w-36 rounded-3xl shadow-lg shadow-orange-300/30 font-bold self-center mb-8">Join
+                    Us</button>
+            </div>
         </div>
-    </div>
+        <div
+            class="bg-[url(/img/coffee-sepia.png)] h-[625px] bg-cover pt-32 pl-28 font-one flex flex-row justify-between mb-24">
+            <div>
+                <p class="font-bold text-[54px] text-white mb-5">Get a chance to have an<br>Amazing morning</p>
+                <p class="text-xl/9 text-white mb-6">We are giving you one time opportunity to<br>experience a better
+                    life
+                    with
+                    coffee.</p>
+                <button class="bg-orange-300 h-12 w-36 rounded-3xl shadow-lg shadow-orange-300/30 font-bold mb-8">Order
+                    Now</button>
+            </div>
+            <div>
+                <img src="/img/coffee-bean-corner.png" alt="Beans" class="-mt-[14.5%]">
+                <img src="/img/plastic-cup.png" alt="" class="absolute -mt-[35%] right-[10%]">
+            </div>
+        </div>
+        <div class="font-one">
+            <p class="text-center text-yellow-900 text-[54px] font-bold mb-4">Our coffee perfection feedback</p>
+            <p class="text-xl text-neutral-500 mb-12 text-center">Our customers have amazing things to say about us</p>
+            <img src="/img/coffee-blast.png" alt="Splash of coffee" class="absolute right-0 -my-28">
+            <div class="mx-48 bg-orange-50 h-[524px] border border-orange-200 mb-36">
+                <p class="font-bold text-yellow-900 text-[220px] -mt-12 mx-6">“</p>
+                <p class="text-lg/9 font-semibold text-neutral-500 -mt-36 text-center mx-24 px-8">Lorem Ipsum is simply
+                    dummy text of the
+                    printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever
+                    since
+                    the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen
+                    book.
+                    It has survived not only five centuries, but also the leap into electronic typesetting, remaining
+                    essentially unchanged. It was popularised in the 1960s with the release of Letraset.....</p>
+                <div class="flex flex-row justify-between -mx-10 -my-24 mb-16">
+                    <button
+                        class="bg-orange-300 h-20 w-20 rounded-2xl shadow-lg shadow-orange-300/30 text-yellow-900 font-bold text-2xl flex justify-center items-center"><img
+                            src="/img/vector-left.png" alt="←" class="w-4 h-4"></button>
+                    <button
+                        class="bg-orange-300 h-20 w-20 rounded-2xl shadow-lg shadow-orange-300/30 text-yellow-900 font-bold text-2xl flex justify-center items-center"><img
+                            src="/img/vector-right.png" alt="→" class="w-6 h-6"></button>
+                </div>
+                <div class="flex flex-col items-center">
+                    <p class="text-[28px] text-yellow-900 font-bold text-center">Johnny Thomas</p>
+                    <p class="text-xl text-neutral-500 mb-8 text-center">Project manager</p>
+                    <img src="/img/man-avatar.png" alt="Avatar"
+                        class="w-28 h-28 rounded-2xl shadow-lg shadow-orange-200/30">
+                </div>
+                <div>
+                    <img src="/img/coffee-blast.png" alt="Splash of coffee"
+                        class="rotate-180 absolute left-0 -mx-8 -my-60">
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="bg-[url(/img/coffee-sepia.png)] bg-cover h-[374px] font-one flex flex-col items-center">
+            <p class="font-bold text-[54px] text-white mb-5 text-center pt-20 mb-4">Subscribe to get the latest news</p>
+            <p class="text-xl text-white mb-6 text-center">Don't miss out on our latest news, updates, tips and special
+                offers</p>
+            <div class="flex justify-between">
+                <input type="email" class="self-center w-[498px] h-16 p-6 rounded-[4px] bg-orange-50"
+                    placeholder="Enter your mail">
+                <button
+                    class="bg-orange-300 h-16 w-36 rounded-[4px] shadow-lg shadow-orange-300/30 text-yellow-900 font-bold text-xl -mx-[6px]">Subscribe</button>
+            </div>
+        </div>
+        <div class="flex alsolute justify-between -my-64">
+            <img src="/img/coffee-cup-footer.png" alt="">
+            <img src="/img/coffee-cup-footer.png" alt="" class="-scale-x-100">
+        </div>
+        <div
+            class="bg-[url(/img/footer-beans.png)] bg-yellow-950 bg-blend-overlay h-[490px] mt-36 flex justify-around gap-16 font-one">
+            <div class="flex flex-col mt-40 w-96">
+                <img src="img/bean-scene.png" alt="" class="w-48 h-15 mb-4 py-4">
+                <p class="text-white text-sm/6 text-left text-wrap mb-5">Lorem ipsum dolor sit amet consectetur
+                    adipisicing
+                    elit. Natus
+                    est impedit ipsum explicabo reprehenderit, assumenda doloribus consequatur recusandae, dolorem id
+                    enim quibusdam velit error non libero quam doloremque aperiam modi.</p>
+                <div class="flex justify-between w-36 gap-5">
+                    <a href=""><img src="/img/facebook.png" alt=""></a>
+                    <a href=""><img src="/img/insta.png" alt=""></a>
+                    <a href=""><img src="/img/youtube.png" alt=""></a>
+                    <a href=""><img src="/img/twitter.png" alt=""></a>
+                </div>
+            </div>
+            <nav class="flex flex-col mt-20 font-one">
+                <p class="text-[26px] text-white mb-12 text-left font-bold pt-20">About</p>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">Menu</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">Features</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">News & Blogs</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">Help & Supports</p>
+                </a>
+            </nav>
+            <nav class="flex flex-col mt-20 font-one">
+                <p class="text-[26px] text-white mb-12 text-left font-bold pt-20">Company</p>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">How we work</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">Terms of service</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">Pricing</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">FAQ</p>
+                </a>
+            </nav>
+            <nav class="flex flex-col mt-20 font-one">
+                <p class="text-[26px] text-white mb-6 text-left font-bold pt-20">Contact us</p>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">Akshya Nagar 1st Block 1st Cross,<br>Rammurthy
+                        nagar, Bangalore-560016</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">+1 202-918-2132</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">beanscene@gmail.com</p>
+                </a>
+                <a href="">
+                    <p class="text-white text-lg/7 text-left text-wrap mb-5">www.beanscene.com</p>
+                </a>
+            </nav>
+        </div>
+    </footer>
 </body>
 
 </html>
